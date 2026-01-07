@@ -10,6 +10,7 @@
 - [Open Source Libraries SDKs](#open-source-libraries-sdks)
 - [Testing Dev Tools & Sandboxes](#testing-dev-tools--sandboxes)
 - [Platform Documentation (LMS Integrations)](#platform-documentation-lms-integrations)
+- [Cloud Services](#cloud-services)
 - [Security, Signing & Tokens](#security-signing--tokens)
 - [Articles, Guides & Deep Dives](#articles-guides--deep-dives)
 - [Example Projects & Starters](#example-projects--starters)
@@ -38,17 +39,22 @@
 
 ## Open Source Libraries SDKs
 
-**Python** — `pylti1.3`, Django examples
+**Python**
 - https://github.com/dmitry-viskov/pylti1.3
+- https://github.com/academic-innovation/django-lti
 
-**Node.js / TS** — `ltijs`, legacy `ims-lti`
+**Node.js**
 - https://github.com/Cvmcosta/ltijs
 
-**Java** — Apereo Java LTI Tool
+**Java**
 - https://github.com/Apereo/java-lti-tool
 
-**PHP / .NET / Moodle** — major provider implementations
+**PHP / .NET**
+- https://github.com/LtiLibrary/LtiAdvantage
+- https://github.com/1EdTech/lti-1-3-php-library
 
+**Java**
+- https://github.com/UOC/java-lti-1.3
 
 ## Testing Dev Tools & Sandboxes
 
@@ -56,6 +62,7 @@
 - **Canvas Dev Key Config** — https://canvas.instructure.com/doc/api/file.lti_dev_key_config.html
 - **Moodle Sandbox** — https://sandbox.moodledemo.net/
 - **Anthology / Blackboard Dev Portal** — https://developer.anthology.com/
+- **saLTIre** - https://saltire.lti.app/
 
 
 ## Platform Documentation (LMS Integrations)
@@ -65,6 +72,9 @@
 - **Brightspace** — https://docs.brightspace.com/
 - **Blackboard** — https://docs.anthology.com/
 
+## Cloud Services
+
+- **AWS Samples - Enable LTI (eLTI)** - https://aws-samples.github.io/enable-lti
 
 ## Security, Signing & Tokens
 
@@ -75,21 +85,25 @@
 
 ## Articles, Guides & Deep Dives
 
-- LTI 1.3 & Advantage fundamentals
+- **LTI-bootcamp-python** - https://github.com/1EdTech/LTI-bootcamp-python
 - OAuth2 / security migration from 1.x - https://blackboard.github.io/lti/migrating/migrating-11
 - Deep Linking vs manual placement
 
 ## Example Projects & Starters
 
-- Ex
+- **CSSPLICE/LTI** - https://github.com/CSSPLICE/LTI
+- **lti-example** - https://github.com/macewan-cs/lti-example
+- **ltijs-demo-server** - https://github.com/Cvmcosta/ltijs-demo-server
+- **ltijs-demo-client** https://github.com/Cvmcosta/ltijs-demo-client
 
 ## Architecture & Integration Patterns
 
-- ex
+- **LTI integration** - https://www.drillster.com/info/developers/integration-types/lti/
 
 ## License & Trademark
 
-- ex
+- **Trademarks** - https://www.1edtech.org/about/legal/trademarks
+- **LTI Trademark** https://www.trademarkia.com/learning-tools-interoperability-lti-85775065
 
 ## Contribute
 
